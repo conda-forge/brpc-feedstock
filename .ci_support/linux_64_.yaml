@@ -27,7 +27,7 @@ libprotobuf:
 openssl:
 - '3.5'
 rdma_core:
-- '65'
+- '66'
 target_platform:
 - linux-64
 zip_keys:
